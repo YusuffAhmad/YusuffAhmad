@@ -1,10 +1,6 @@
 # 👋 Hi, I’m Ahmad Yusuff
 
 **Software Engineer** crafting scalable, resilient distributed systems with **.NET**, advanced system design, and cloud-native technologies.  
-Currently extending terrestrial networking principles to the final frontier — building the **Solar System Internet**.
-
-### 🔭 Research & Passion
-Researching **Delay/Disruption-Tolerant Networking (DTN)**, **Deep Space Optical Communications (DSOC)**, and interplanetary network architectures. Working toward seamless communication between rovers, orbiters, lunar gateways, and future Mars colonies using Bundle Protocol, store-and-forward overlays, and laser links.
 
 ### 💻 Expertise & Stack
 - **Languages & Frameworks**: .NET, C#, ASP.NET Core, gRPC  
