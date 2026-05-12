@@ -11,7 +11,7 @@
 - **Lead Organizer** – Google Developer Group on Campus FUNAAB  
 - Mentored 500+ students & junior developers since 2022  
 - Core mentor at **Code Learners Hub** & **Tekisite NGO** (teaching tech to secondary school students to combat cybercrime)  
-- Frequent speaker, workshop host, and Twitter/X Spaces organizer on backend, cloud, DevOps, and space communications
+- Frequent speaker, workshop host, and Twitter/X Spaces organizer on backend, cloud, DevOps, and community building
   
 ---
 
