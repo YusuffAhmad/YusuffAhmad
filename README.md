@@ -1,6 +1,16 @@
 # 👋 Hi, I’m Ahmad Yusuff
 
-**Software Engineer** crafting scalable, resilient distributed systems with **.NET**, advanced system design, and cloud-native technologies.  
+**Backend Software** Engineer specialized in **C#/.NET and Python**, and an ecosystem builder driving technical communities across Nigeria.
+
+- 💻 **Engineering Stack:** C#, ASP.NET Core, SQL Server, PostgreSQL, Supabase, Python (AI/ML).
+- 🏛️ **Ecosystem Leadership:** Lead Organizer at GDG on Campus FUNAAB | Convener, G-SPARK Summit.
+- 📜 **Civic Governance:** General Secretary, FUNAABSU (Commended by Vice-Chancellor).
+- 🔬 **Academic Service:** Peer Reviewer, IEEE RIVF 2026 | 1st Place, ProduceAfrica Challenge.
+
+### 🌐 Connect & Collaborate
+- 💼 LinkedIn: [linkedin.com/in/yusuff-ahmad](https://www.linkedin.com/in/yusuff-ahmad)
+- 🖥️ Personal Website: [yusuffahmad.dev](https://yusuffahmad.dev)
+- ✉️ Direct Inquiries: yusuffahmad@example.com
 
 ### 💻 Expertise & Stack
 - **Languages & Frameworks**: .NET, C#, ASP.NET Core, gRPC  
