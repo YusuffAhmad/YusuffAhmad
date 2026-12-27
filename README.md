@@ -2,16 +2,6 @@
 
 **Backend Software** Engineer specialized in **C#/.NET and Python**, and an ecosystem builder driving technical communities across Nigeria.
 
-- 💻 **Engineering Stack:** C#, ASP.NET Core, SQL Server, PostgreSQL, Supabase, Python (AI/ML).
-- 🏛️ **Ecosystem Leadership:** Lead Organizer at GDG on Campus FUNAAB | Convener, G-SPARK Summit.
-- 📜 **Civic Governance:** General Secretary, FUNAABSU (Commended by Vice-Chancellor).
-- 🔬 **Academic Service:** Peer Reviewer, IEEE RIVF 2026 | 1st Place, ProduceAfrica Challenge.
-
-### 🌐 Connect & Collaborate
-- 💼 LinkedIn: [linkedin.com/in/yusuff-ahmad](https://www.linkedin.com/in/yusuff-ahmad)
-- 🖥️ Personal Website: [yusuffahmad.dev](https://yusuffahmad.dev)
-- ✉️ Direct Inquiries: yusuffahmad@example.com
-
 ### 💻 Expertise & Stack
 - **Languages & Frameworks**: .NET, C#, ASP.NET Core, gRPC  
 - **Distributed Systems**: Event-Driven Architecture, CQRS, Message Queues, Sagas  
@@ -22,7 +12,12 @@
 - Mentored 500+ students & junior developers since 2022  
 - Core mentor at **Code Learners Hub** & **Tekisite NGO** (teaching tech to secondary school students to combat cybercrime)  
 - Frequent speaker, workshop host, and Twitter/X Spaces organizer on backend, cloud, DevOps, and community building
-  
+
+### 🌐 Connect & Collaborate
+- 💼 LinkedIn: [linkedin.com/in/yusuff-ahmad](https://www.linkedin.com/in/yusuff-ahmad)
+- 🖥️ Personal Website: [yusuffahmad.dev](https://yusuffahmad.dev)
+- ✉️ Direct Inquiries: yusuffahmad2005@gmail.com
+
 ---
 
 ### 🚀 Tech Stack & Tools
